@@ -50,39 +50,47 @@
       },
       "experience": {
         "title": "Latest work experience",
-        "active": "November 2024 – December 2025",
+        "active": "May 2026 – November 2026",
         "current": {
-          "period": "November 2024 – present",
-          "position": "Frontend Developer",
+          "period": "May 2026 – November 2026",
+          "position": "Front-end Developer",
           "type": "Full-time",
-          "company": "Pixoram",
+          "company": "JoinToIt",
           "description": [
-            "I work as a Frontend Developer in a product company, where I build multilingual, SEO-optimized websites using Next.js, TypeScript, React.js, and Vite.",
-            "I collaborate closely with the team, manage version control, and ensure stable development processes.",
-            "I participate in building projects using various microservices and develop branded websites for partner companies on demand."
+            "Took part in the full development cycle — from requirements discussions with clients to feature implementation and release.",
+            "Built a streaming platform, a cryptocurrency monitoring service and a set of crypto calculators.",
+            "Communicated directly with international clients and helped onboard new developers."
           ]
         }
       },
       "skills": {
         "titleBold": "My",
         "titleRest": "Skillset",
-        "description": "In my work, I use modern technologies, tools, and development approaches that help build efficient, fast, and scalable web applications. My stack includes both client-side and backend tools, as well as state management systems, databases, and UI utilities. This enables me to create solutions that combine clean code, well-designed architecture, and a smooth user experience.",
+        "description": "In my work, I use modern technologies, tools, and development approaches that help build efficient, fast, and scalable web applications. My stack includes both client-side and backend tools, as well as state management systems, databases, and UI utilities. This enables me to create solutions that combine clean code, well-designed architecture, and a smooth user experience. I also actively use AI tools — Claude Code, OpenAI Codex, ChatGPT, Gemini and Perplexity — to speed up development and routine tasks.",
         "items": [
-          "CSS",
+          "Next.js",
           "React",
-          "Node.js",
-          "MySQL",
-          "MongoDB",
-          "Redux Toolkit",
-          "Linux",
-          "HTML",
-          "GitHub",
-          "JQuery",
-          "JavaScript",
-          "Git",
-          "Express",
           "TypeScript",
-          "Next.js"
+          "JavaScript",
+          "Redux Toolkit",
+          "HTML",
+          "CSS",
+          "Node.js",
+          "Express",
+          "MongoDB",
+          "MySQL",
+          "Vite",
+          "Git",
+          "GitHub",
+          "Linux",
+          "jQuery"
+        ],
+        "aiItems": [
+          "Claude Code",
+          "OpenAI Codex",
+          "ChatGPT",
+          "Gemini",
+          "Perplexity"
         ]
       },
       "projects": {
@@ -258,9 +266,9 @@
         "url": "http://www.linkedin.com/in/valentyn-strukalo-07b747286"
       },
       "email": "strukalo.valentyn@gmail.com",
-      "whatsapp": "+380990577835",
-      "telegram": "@str_kl",
-      "telegram_url": "https://t.me/str_kl",
+      "whatsapp": "+380754050198",
+      "whatsapp_note": "via WhatsApp",
+      "whatsapp_url": "https://wa.me/380754050198",
       "github": {
         "label": "valentyn-strukalo",
         "url": "https://github.com/32Valik92"

@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useTranslations } from "next-intl";
 
 import { EducationItem } from "@/types";
@@ -80,14 +79,10 @@ const AboutTab = () => {
           <div className="space-y-[16px] md:space-y-[20px]">
             <div className="w-full">
               <div className="flex justify-between items-center mb-[12px] md:mb-[16px] w-full gap-[10px]">
-                <div>
-                  <Image
-                    src="/images/about/last_logo.png"
-                    alt="last_logo"
-                    width={200}
-                    height={106}
-                    className="max-w-[110px] sm:max-w-[125px] md:max-w-[135px]"
-                  />
+                <div
+                  className="shrink-0 flex items-center justify-center w-[110px] sm:w-[125px] md:w-[135px] aspect-[200/106] bg-[var(--main-back)] text-[var(--white)] font-extrabold text-[18px] sm:text-[20px] md:text-[22px] tracking-[0.5px]"
+                >
+                  {t("experience.current.company")}
                 </div>
                 <div className="border-l-[1px] border-b-[1px] border-[var(--white)] px-[8px] md:px-[10px] font-semibold text-center text-[12px] sm:text-[13px] md:text-[18px]">
                   {t("experience.active")}

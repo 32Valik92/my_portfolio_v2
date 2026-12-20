@@ -76,24 +76,15 @@ const LetsStartSection = () => {
                   width={20}
                   height={20}
                 />
-                <span className="hover:text-[var(--main-first)] hover:scale-[1.05]">{t("whatsapp")}</span>
-              </div>
-
-              <div className="flex items-center gap-[10px]">
-                <Image
-                  src="/images/contact/telegram.svg"
-                  alt="Telegram"
-                  width={20}
-                  height={20}
-                />
                 <Link
-                  href={t("telegram_url")}
+                  href={t("whatsapp_url")}
                   target="_blank"
                   rel="noreferrer"
                   className="hover:opacity-[0.8] hover:text-[var(--main-first)] hover:scale-[1.05] transition-all duration-200"
                 >
-                  {t("telegram")}
+                  {t("whatsapp")}
                 </Link>
+                <span className="whitespace-nowrap text-[12px] sm:text-[13px] text-[var(--gray-1)]">{t("whatsapp_note")}</span>
               </div>
 
               <div className="flex items-center gap-[10px]">

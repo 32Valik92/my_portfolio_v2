@@ -50,39 +50,47 @@
       },
       "experience": {
         "title": "Letzte Arbeitsstelle",
-        "active": "November 2024 – Dezember 2025",
+        "active": "Mai 2026 – November 2026",
         "current": {
-          "period": "November 2024 – heute",
-          "position": "Frontend Developer",
+          "period": "Mai 2026 – November 2026",
+          "position": "Front-end Developer",
           "type": "Full-time",
-          "company": "Pixoram",
+          "company": "JoinToIt",
           "description": [
-            "Ich arbeite als Frontend Developer in einem Produktunternehmen, in dem ich mehrsprachige, SEO-optimierte Websites auf Basis von Next.js, TypeScript, React.js und Vite entwickle.",
-            "Ich arbeite eng mit dem Team zusammen, bin für das Versionsmanagement verantwortlich und sorge für stabile Entwicklungsprozesse.",
-            "Ich beteilige mich an Projekten mit verschiedenen Microservices und entwickle außerdem gebrandete Websites für Partnerunternehmen auf Anfrage."
+            "Am gesamten Entwicklungszyklus beteiligt – von der Abstimmung der Anforderungen mit Kunden bis zur Umsetzung und zum Release.",
+            "Entwicklung einer Streaming-Plattform, eines Services zur Beobachtung von Kryptowährungen und verschiedener Krypto-Rechner.",
+            "Direkte Kommunikation mit internationalen Kunden und Unterstützung beim Onboarding neuer Entwickler."
           ]
         }
       },
       "skills": {
         "titleBold": "Meine",
         "titleRest": "Fähigkeiten",
-        "description": "In meiner Arbeit verwende ich moderne Technologien, Tools und Entwicklungsansätze, die dabei helfen, effiziente, schnelle und skalierbare Webanwendungen zu erstellen. Mein Stack umfasst sowohl den Client-Bereich als auch Backend-Tools, State-Management-Systeme, Datenbanken und UI-Werkzeuge. Dadurch entstehen Lösungen, die sauberen Code, durchdachte Architektur und ein angenehmes Nutzererlebnis vereinen.",
+        "description": "In meiner Arbeit verwende ich moderne Technologien, Tools und Entwicklungsansätze, die dabei helfen, effiziente, schnelle und skalierbare Webanwendungen zu erstellen. Mein Stack umfasst sowohl den Client-Bereich als auch Backend-Tools, State-Management-Systeme, Datenbanken und UI-Werkzeuge. Dadurch entstehen Lösungen, die sauberen Code, durchdachte Architektur und ein angenehmes Nutzererlebnis vereinen. Außerdem nutze ich aktiv KI-Tools wie Claude Code, OpenAI Codex, ChatGPT, Gemini und Perplexity, um die Entwicklung und Routineaufgaben zu beschleunigen.",
         "items": [
-          "CSS",
+          "Next.js",
           "React",
-          "Node.js",
-          "MySQL",
-          "MongoDB",
-          "Redux Toolkit",
-          "Linux",
-          "HTML",
-          "GitHub",
-          "JQuery",
-          "JavaScript",
-          "Git",
-          "Express",
           "TypeScript",
-          "Next.js"
+          "JavaScript",
+          "Redux Toolkit",
+          "HTML",
+          "CSS",
+          "Node.js",
+          "Express",
+          "MongoDB",
+          "MySQL",
+          "Vite",
+          "Git",
+          "GitHub",
+          "Linux",
+          "jQuery"
+        ],
+        "aiItems": [
+          "Claude Code",
+          "OpenAI Codex",
+          "ChatGPT",
+          "Gemini",
+          "Perplexity"
         ]
       },
       "projects": {
@@ -258,9 +266,9 @@
         "url": "http://www.linkedin.com/in/valentyn-strukalo-07b747286"
       },
       "email": "strukalo.valentyn@gmail.com",
-      "whatsapp": "+380990577835",
-      "telegram": "@str_kl",
-      "telegram_url": "https://t.me/str_kl",
+      "whatsapp": "+380754050198",
+      "whatsapp_note": "über WhatsApp",
+      "whatsapp_url": "https://wa.me/380754050198",
       "github": {
         "label": "valentyn-strukalo",
         "url": "https://github.com/32Valik92"

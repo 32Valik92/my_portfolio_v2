@@ -273,7 +273,7 @@ const HomeHero = () => {
         >
           <div className="text-[var(--white)] font-extrabold text-[80px] md:text-[100px] leading-[75px]">
             <div>20</div>
-            <div>25</div>
+            <div>27</div>
           </div>
           <canvas
             ref={canvasRef}
