@@ -55,7 +55,7 @@ const LetsStart3DText = () => {
       className="w-[340px] h-[260px] sm:w-[420px] sm:h-[300px] md:w-[500px] md:h-[360px]"
     >
       <Canvas
-        className="lg:mt-[40px] lg:ml-[40px] cursor-pointer"
+        className="lg:mt-[80px] lg:ml-[40px] cursor-pointer"
 
         /* -----------------------------------------------------
          *  position: [x, y, z]      → де знаходитиметься камера

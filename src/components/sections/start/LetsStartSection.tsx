@@ -11,7 +11,7 @@ const LetsStartSection = () => {
 
   return (
     <section className="w-full flex justify-center sm:py-[80px]">
-      <div className="mb-[50px] lg:mb-0 w-full max-w-[1400px] flex flex-col lg:flex-row justify-center items-center lg:justify-around gap-[40px] sm:px-[24px] md:px-[40px]">
+      <div className="mb-[50px] lg:mb-0 w-full max-w-[1400px] flex flex-col lg:flex-row justify-center items-center lg:items-start lg:justify-around gap-[40px] sm:px-[24px] md:px-[40px]">
 
         {/* LET'S START */}
         <div className="lg:order-2 flex flex-col items-center lg:items-end text-center lg:text-right">
