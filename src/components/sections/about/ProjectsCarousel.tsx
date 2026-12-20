@@ -64,7 +64,7 @@ const ProjectsCarousel = ({
   return (
     <>
       {/* Carousel (Swiper) */}
-      <div className="w-full flex justify-center min-h-[345px]">
+      <div className="w-full min-w-0 flex justify-center">
         <Swiper
           onSwiper={(swiperInstance) => {
             swiperRef.current = swiperInstance;
@@ -75,10 +75,20 @@ const ProjectsCarousel = ({
             setActiveIndex(swiperInstance.realIndex);
           }}
           slidesPerView={1}
-          spaceBetween={0}
+          spaceBetween={16}
           breakpoints={{
             640: {
-              slidesPerView: 3,
+              slidesPerView: 1.6,
+              centeredSlides: true,
+              spaceBetween: 16,
+            },
+            1024: {
+              slidesPerView: 2.2,
+              centeredSlides: true,
+              spaceBetween: 20,
+            },
+            1280: {
+              slidesPerView: 2.5,
               centeredSlides: true,
               spaceBetween: 24,
             },
@@ -91,7 +101,7 @@ const ProjectsCarousel = ({
             return (
               <SwiperSlide
                 key={project.slug}
-                className="group flex flex-col items-center gap-[5px] w-full md:!w-auto relative"
+                className="group !flex flex-col items-center gap-[8px] relative py-[8px]"
               >
                 {/* Card */}
                 <div
@@ -99,17 +109,13 @@ const ProjectsCarousel = ({
                   className={`
                     cursor-pointer relative overflow-hidden rounded-[32px]
                     bg-[var(--gray-2)] border-[2px] border-[var(--gray-2)]
-                    ${
-              isActive
-                ? "w-[100%] h-[260px] md:w-[520px] md:h-[320px]"
-                : "w-[100%] h-[260px] md:w-[260px] md:h-[260px]"
-              }
+                    w-full aspect-[16/10]
                     flex-shrink-0
                     transition-all duration-300
                     ${
               isActive
-                ? "scale-[1] filter-none opacity-[1]"
-                : "scale-[0.9] opacity-[0.7] blur-[2px]"
+                ? "sm:scale-[1] filter-none opacity-[1]"
+                : "sm:scale-[0.85] sm:opacity-[0.7] sm:blur-[2px]"
               }
                     hover:scale-[1.02] hover:opacity-[1] hover:blur-[0px]
                   `}
@@ -152,7 +158,7 @@ const ProjectsCarousel = ({
                     text-[16px] leading-[20px] font-semibold text-[var(--white)]
                     text-center w-full
                     transition-all duration-300
-                    ${isActive ? "" : "blur-[2px] group-hover:blur-[0px]"}
+                    ${isActive ? "" : "sm:blur-[2px] sm:opacity-[0.7] group-hover:blur-[0px] group-hover:opacity-100"}
                   `}
                 >
                   {project.title}

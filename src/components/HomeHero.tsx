@@ -247,10 +247,10 @@ const HomeHero = () => {
   }, []);
 
   return (
-    <div className="relative w-full h-auto lg:h-[calc(100vh-90px)] pt-[30px] pb-[50px] flex flex-col lg:flex-row items-center gap-[40px] text-[var(--white)]">
+    <div className="relative w-full h-auto lg:h-[clamp(640px,calc(100vh-90px),900px)] pt-[30px] pb-[50px] flex flex-col lg:flex-row items-center gap-[40px] text-[var(--white)]">
       {/* ЛІВА СТОРОНА */}
-      <div className="w-full md:w-[50%] flex flex-col items-center md:items-start gap-[20px] md:gap-[48px]">
-        <div className="relative w-full max-w-[360px] md:max-w-[600px] ml-auto">
+      <div className="w-full lg:w-[50%] flex flex-col items-center lg:items-start gap-[20px] md:gap-[32px] lg:gap-[48px]">
+        <div className="relative w-full max-w-[360px] sm:max-w-[440px] lg:max-w-[600px] mx-auto lg:mr-0 lg:ml-auto">
           <Image
             src="/images/hero/hero_me.webp"
             alt={t("photoAlt")}
@@ -260,7 +260,7 @@ const HomeHero = () => {
             priority
           />
         </div>
-        <div className="w-full flex flex-col text-center md:text-right font-semibold text-[16px] md:text-[35px] gap-[6px] md:gap-0 tracking-[1px] uppercase leading-[35px]">
+        <div className="w-full flex flex-col text-center lg:text-right font-semibold text-[16px] sm:text-[22px] md:text-[28px] xl:text-[35px] gap-[6px] lg:gap-0 tracking-[1px] uppercase leading-[1.25] xl:leading-[35px] break-words">
           <span>{t("tagName")}</span>
           <span>{t("tagRole")}</span>
         </div>
@@ -269,7 +269,7 @@ const HomeHero = () => {
       <div className="hidden sm:flex w-full max-w-[680px] lg:w-[50%] justify-center relative h-full">
         <div
           ref={orangeRef}
-          className="relative w-full max-w-[680px] md:max-w-none h-[700px] lg:h-full bg-[var(--main-first)] rounded-[25px] md:rounded-[35px] overflow-hidden pt-[20px] pl-[20px] md:pt-[30px] md:pl-[30px]"
+          className="relative w-full max-w-[680px] lg:max-w-none h-[440px] md:h-[520px] lg:h-full bg-[var(--main-first)] rounded-[25px] md:rounded-[35px] overflow-hidden pt-[20px] pl-[20px] md:pt-[30px] md:pl-[30px]"
         >
           <div className="text-[var(--white)] font-extrabold text-[80px] md:text-[100px] leading-[75px]">
             <div>20</div>

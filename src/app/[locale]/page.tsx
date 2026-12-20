@@ -25,13 +25,13 @@ export default function HomePage(){
       </Section>
 
       <Section id="lets-start-section">
-        <div className="w-full mt-[70px] md:px-[50px] relative">
+        <div className="w-full mt-[50px] md:mt-[70px] lg:px-[50px] relative">
           <Image
             src="/images/contact/contact_bg.webp"
             alt="contact_bg"
             width={1866}
             height={954}
-            className="w-[100%] absolute left-0 top-0 z-[-1] hidden md:block"
+            className="w-[100%] absolute left-0 top-0 z-[-1] hidden lg:block"
           />
 
           <LetsStartSection />

@@ -89,7 +89,7 @@ const Header = () => {
   };
 
   return (
-    <header className="w-full flex justify-center bg-[var(--main-back)] h-auto md:h-[90px]">
+    <header className="w-full flex justify-center bg-[var(--main-back)] h-auto lg:h-[90px]">
       <div className="relative w-full max-w-[1400px] flex items-center justify-between px-[16px] py-[16px]">
         <div className="flex flex-col leading-[24px]">
           <span className="text-[25px] font-semibold text-[var(--white)] tracking-[1px]">
@@ -101,31 +101,31 @@ const Header = () => {
         </div>
 
         {/* ======= DESKTOP HEADER ======= */}
-        <nav className="hidden md:flex items-center gap-[40px]">
+        <nav className="hidden lg:flex items-center gap-[28px] xl:gap-[40px]">
           <div
             onClick={() => handleNavClick("home")}
-            className="text-[22px] text-[var(--white)] hover:opacity-70 cursor-pointer"
+            className="text-[20px] xl:text-[22px] text-[var(--white)] hover:opacity-70 cursor-pointer"
           >
             {t("home")}
           </div>
 
           <div
             onClick={() => handleNavClick("about")}
-            className="text-[22px] text-[var(--white)] hover:opacity-70 cursor-pointer"
+            className="text-[20px] xl:text-[22px] text-[var(--white)] hover:opacity-70 cursor-pointer"
           >
             {t("about")}
           </div>
 
           <div
             onClick={() => handleNavClick("skills")}
-            className="text-[22px] text-[var(--white)] hover:opacity-70 cursor-pointer"
+            className="text-[20px] xl:text-[22px] text-[var(--white)] hover:opacity-70 cursor-pointer"
           >
             {t("skills")}
           </div>
 
           <div
             onClick={() => handleNavClick("projects")}
-            className="text-[22px] text-[var(--white)] hover:opacity-70 cursor-pointer"
+            className="text-[20px] xl:text-[22px] text-[var(--white)] hover:opacity-70 cursor-pointer"
           >
             {t("projects")}
           </div>
@@ -219,7 +219,7 @@ const Header = () => {
         <button
           type="button"
           onClick={toggleMenu}
-          className="flex md:hidden items-center justify-center w-[32px] h-[32px] rounded-[8px] bg-[var(--main-back)]"
+          className="flex lg:hidden items-center justify-center w-[32px] h-[32px] rounded-[8px] bg-[var(--main-back)]"
           aria-label="Toggle navigation"
         >
           <div className="relative w-[18px] h-[14px]">
@@ -244,7 +244,7 @@ const Header = () => {
         {/* open mob menu */}
         <div
           className={`
-            fixed inset-0 z-[40] md:hidden bg-[var(--main-back)] transition-transform duration-[320ms] ease-out
+            fixed inset-0 z-[40] lg:hidden bg-[var(--main-back)] transition-transform duration-[320ms] ease-out
             ${
     isOpen
       ? "opacity-100 translate-y-[0px] pointer-events-auto"

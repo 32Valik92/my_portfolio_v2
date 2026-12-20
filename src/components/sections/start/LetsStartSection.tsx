@@ -11,15 +11,15 @@ const LetsStartSection = () => {
 
   return (
     <section className="w-full flex justify-center sm:py-[80px]">
-      <div className="mb-[50px] md:mb-0 w-full max-w-[1400px] flex flex-col lg:flex-row justify-center items-center md:items-start md:justify-around gap-[40px] sm:px-[24px] md:px-[40px]">
+      <div className="mb-[50px] lg:mb-0 w-full max-w-[1400px] flex flex-col lg:flex-row justify-center items-center lg:justify-around gap-[40px] sm:px-[24px] md:px-[40px]">
 
         {/* LET'S START */}
-        <div className="md:order-2 flex flex-col items-center lg:items-end text-center lg:text-right">
+        <div className="lg:order-2 flex flex-col items-center lg:items-end text-center lg:text-right">
           <LetsStart3DText />
         </div>
 
         {/* Second  part */}
-        <div className="md:order-1 flex flex-col justify-center items-center p-[6px]  bg-[var(--white)] text-[var(--main-back)] rounded-[42px] w-[300px] sm:w-[340px] md:w-[380px] overflow-hidden">
+        <div className="lg:order-1 flex flex-col justify-center items-center p-[6px]  bg-[var(--white)] text-[var(--main-back)] rounded-[42px] w-[300px] sm:w-[340px] md:w-[380px] overflow-hidden">
           <div className="relative w-full">
             <Image
               src="/images/contact/contact_me.webp"

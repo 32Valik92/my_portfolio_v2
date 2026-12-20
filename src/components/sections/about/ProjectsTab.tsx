@@ -49,7 +49,7 @@ const ProjectsTab = () => {
   };
 
   return (
-    <div className="w-full flex flex-col items-center gap-[24px]">
+    <div className="w-full min-w-0 flex flex-col items-center gap-[24px]">
       <ProjectsCarousel
         projects={projects}
         activeIndex={activeIndex}

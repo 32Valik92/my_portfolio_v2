@@ -71,7 +71,7 @@ const SkillsTab = () => {
           {/* orbit ring */}
           <div
             aria-hidden
-            className="absolute left-1/2 top-1/2 w-[118%] h-[34%] -translate-x-1/2 -translate-y-1/2 -rotate-[14deg] rounded-[50%] border-[2px] border-[rgba(232,80,2,0.35)] pointer-events-none"
+            className="absolute left-1/2 top-1/2 w-[106%] sm:w-[118%] h-[34%] -translate-x-1/2 -translate-y-1/2 -rotate-[14deg] rounded-[50%] border-[2px] border-[rgba(232,80,2,0.35)] pointer-events-none"
           />
 
           <div className="relative flex flex-col items-center gap-y-[10px] md:gap-y-[14px] px-[4%]">

@@ -15,9 +15,9 @@ const AboutTab = () => {
     : [];
 
   return (
-    <div className="w-full flex flex-col lg:flex-row gap-[15px] md:gap-[20px] lg:gap-[25px]">
+    <div className="w-full grid grid-cols-1 md:grid-cols-2 xl:grid-cols-[4fr_2.2fr_3fr] gap-y-[28px] md:gap-x-[32px] xl:gap-x-[25px]">
       {/* left tab */}
-      <div className="flex-4 flex flex-col gap-[32px] md:gap-[40px] lg:gap-[60px] pb-[20px] md:pb-0">
+      <div className="md:col-span-2 xl:col-span-1 flex flex-col">
         <div className="flex flex-col gap-[20px] md:gap-[24px] lg:gap-[32px]">
           <h2
             className="text-[28px] sm:text-[32px] md:text-[40px] lg:text-[40px] font-semibold leading-[0.85] text-[var(--white)]"
@@ -36,7 +36,7 @@ const AboutTab = () => {
 
       {/* center tab */}
       <div
-        className="flex-2 flex flex-col gap-[24px] md:gap-[32px] px-0 md:px-[20px] py-[16px] md:py-0 border-[var(--gray-3)] border-t-[3px] border-b-[3px] border-l-0 border-r-0 md:border-t-0 md:border-b-0 md:border-l-[3px] md:border-r-[3px]"
+        className="min-w-0 flex flex-col gap-[24px] md:gap-[32px] pt-[24px] border-t-[3px] border-[var(--gray-3)] xl:pt-0 xl:border-t-0 xl:border-l-[3px] xl:border-r-[3px] xl:px-[20px]"
       >
         <h3 className="text-[26px] sm:text-[30px] md:text-[34px] lg:text-[40px] font-semibold leading-[0.85] text-[var(--white)]">
           {t("education.title")}
@@ -47,9 +47,9 @@ const AboutTab = () => {
               key={index}
               className="bg-[var(--white)] rounded-[20px] px-[15px] py-[13px] flex flex-col gap-[8px] text-[var(--main-back)]"
             >
-              <div className="flex justify-between items-center text-[13px] sm:text-[14px] md:text-[15px] gap-[8px]">
+              <div className="flex flex-wrap justify-between items-center text-[13px] sm:text-[14px] md:text-[15px] gap-[8px]">
                 <span
-                  className="px-[12px] sm:px-[15px] py-[5px] text-[16px] rounded-[15px] bg-[var(--gray-3)] text-[var(--white)]"
+                  className="whitespace-nowrap px-[12px] sm:px-[15px] py-[5px] text-[14px] sm:text-[16px] rounded-[15px] bg-[var(--gray-3)] text-[var(--white)]"
                 >
                   {item.period}
                 </span>
@@ -69,7 +69,7 @@ const AboutTab = () => {
       </div>
 
       {/* right tab */}
-      <div className="flex-3 flex flex-col gap-[32px] md:gap-[40px] pt-[20px] md:pt-0">
+      <div className="min-w-0 flex flex-col pt-[24px] border-t-[3px] border-[var(--gray-3)] xl:pt-0 xl:border-t-0">
         <div>
           <h3
             className="text-[26px] sm:text-[30px] md:text-[34px] lg:text-[40px] font-semibold mb-[20px] md:mb-[24px] leading-[0.85] text-[var(--white)]"
@@ -78,13 +78,13 @@ const AboutTab = () => {
           </h3>
           <div className="space-y-[16px] md:space-y-[20px]">
             <div className="w-full">
-              <div className="flex justify-between items-center mb-[12px] md:mb-[16px] w-full gap-[10px]">
+              <div className="flex flex-wrap justify-between items-center mb-[12px] md:mb-[16px] w-full gap-[10px]">
                 <div
                   className="shrink-0 flex items-center justify-center w-[110px] sm:w-[125px] md:w-[135px] aspect-[200/106] bg-[var(--main-back)] text-[var(--white)] font-extrabold text-[18px] sm:text-[20px] md:text-[22px] tracking-[0.5px]"
                 >
                   {t("experience.current.company")}
                 </div>
-                <div className="border-l-[1px] border-b-[1px] border-[var(--white)] px-[8px] md:px-[10px] font-semibold text-center text-[12px] sm:text-[13px] md:text-[18px]">
+                <div className="border-l-[1px] border-b-[1px] border-[var(--white)] px-[8px] md:px-[10px] font-semibold text-center whitespace-nowrap py-[4px] text-[12px] sm:text-[14px] md:text-[16px]">
                   {t("experience.active")}
                 </div>
               </div>
